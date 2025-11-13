@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=MedLineCollab
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.1.2
+project.is-open-test-settings-after-upload=false
+project.id=df830452-d24e-4edc-9127-de2f2868becc
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=sweisfeldt/medline
